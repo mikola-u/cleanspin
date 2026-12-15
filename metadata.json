@@ -1,0 +1,6 @@
+{
+  "name": "CleanSpin",
+  "description": "Neon disco music censorship studio for auditing Spotify and YouTube Music albums, filtering unwanted languages or artists, masking profanity, and playing clean albums.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
